@@ -1,0 +1,161 @@
+{
+  "Author": "Personal",
+  "Name": "AI Deck · 확정 기능",
+  "Description": "5H, WEEK, 1회 허용, 거부",
+  "Icon": "resources/allow-on.png",
+  "Category": "AI Deck · 확정 기능",
+  "CategoryIcon": "resources/allow-on.png",
+  "Version": "1.1.0",
+  "UUID": "com.ulanzi.ulanzistudio.aideckstable",
+  "Type": "JavaScript",
+  "CodePath": "plugin/app.js",
+  "Actions": [
+    {
+      "Name": "공통 · 5H",
+      "UUID": "com.ulanzi.ulanzistudio.aideckstable.limit5h",
+      "Icon": "resources/codexlimit5h.png",
+      "States": [
+        {
+          "Name": "0",
+          "Image": "resources/codexlimit5h.png"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": [
+        "D200"
+      ],
+      "DisableAutomaticStates": true
+    },
+    {
+      "Name": "공통 · WEEK",
+      "UUID": "com.ulanzi.ulanzistudio.aideckstable.week",
+      "Icon": "resources/codexweek.png",
+      "States": [
+        {
+          "Name": "0",
+          "Image": "resources/codexweek.png"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": [
+        "D200"
+      ],
+      "DisableAutomaticStates": true
+    },
+    {
+      "Name": "Codex · 한 번 허용",
+      "UUID": "com.ulanzi.ulanzistudio.aideckstable.allow",
+      "Icon": "resources/allow-off.png",
+      "States": [
+        {
+          "Name": "0",
+          "Image": "resources/allow-off.png"
+        },
+        {
+          "Name": "1",
+          "Image": "resources/allow-on.png"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": [
+        "D200"
+      ],
+      "DisableAutomaticStates": true
+    },
+    {
+      "Name": "Codex · 거부",
+      "UUID": "com.ulanzi.ulanzistudio.aideckstable.deny",
+      "Icon": "resources/deny-off.png",
+      "States": [
+        {
+          "Name": "0",
+          "Image": "resources/deny-off.png"
+        },
+        {
+          "Name": "1",
+          "Image": "resources/deny-on.png"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": [
+        "D200"
+      ],
+      "DisableAutomaticStates": true
+    },
+    {
+      "Name": "답변 중지 · 시험",
+      "UUID": "com.ulanzi.ulanzistudio.aideckstable.stop",
+      "Icon": "resources/stop-off.png",
+      "States": [
+        {
+          "Name": "unknown",
+          "Image": "resources/stop-off.png"
+        },
+        {
+          "Name": "working",
+          "Image": "resources/stop-active.png"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": [
+        "D200"
+      ],
+      "DisableAutomaticStates": true,
+      "Tooltip": "연결되지 않음"
+    },
+    {
+      "Name": "작업 상태 · 시험",
+      "UUID": "com.ulanzi.ulanzistudio.aideckstable.status",
+      "Icon": "resources/work-unknown.png",
+      "States": [
+        {
+          "Name": "idle",
+          "Image": "resources/work-unknown.png"
+        },
+        {
+          "Name": "working",
+          "Image": "resources/work-active.png"
+        },
+        {
+          "Name": "waiting",
+          "Image": "resources/work-wait.png"
+        },
+        {
+          "Name": "done",
+          "Image": "resources/work-done.png"
+        },
+        {
+          "Name": "error",
+          "Image": "resources/work-error.png"
+        }
+      ],
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": [
+        "D200"
+      ],
+      "DisableAutomaticStates": true,
+      "Tooltip": "연결되지 않음"
+    }
+  ],
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinVersion": "3.0.11"
+  }
+}

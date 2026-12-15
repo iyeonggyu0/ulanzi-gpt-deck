@@ -17,6 +17,31 @@ Ulanzi Deck에서 Windows용 ChatGPT/Codex의 사용량과 작업 상태를 확�
 
 상태 표시는 화면에서 관찰한 정보를 바탕으로 판단합니다. 특히 완료는 작업 중 상태가 끝난 것을 추정하므로 실제 결과와 다를 수 있습니다. 사용량 정보가 제공되지 않으면 `--`로 표시됩니다.
 
+## 사용 화면
+각 정지, 수락, 거절, 음성 인식 버튼은 GPT와 상호작용 하며 상태가 변환되며, 버튼을 물리적으로 클릭시 수락, 정지, 거절, 음성인식 on/off가 가능
+
+### 기본 상태
+<img width="1169" height="695" alt="Frame 124" src="https://github.com/user-attachments/assets/bedee3b7-59fb-437b-a62a-ccc03f7666ad" />
+<br/>
+
+### GPT 답변 중 상태
+<img width="1169" height="695" alt="Frame 125" src="https://github.com/user-attachments/assets/6c77c390-6410-4178-84e3-ab475e1c085d" />
+<br/>
+
+### 사용자 권한 허용 및 거절 대기
+<img width="1169" height="695" alt="Frame 126" src="https://github.com/user-attachments/assets/152eb9c7-48ef-44b5-9558-e15395157e4b" />
+<br/>
+
+### 답변 완료
+<img width="1169" height="695" alt="Frame 127" src="https://github.com/user-attachments/assets/e297fb62-1b8c-4a69-91ba-00c12dd4ec92" />
+<br/>
+
+### 음성 인식 진행 중
+<img width="1169" height="695" alt="Frame 128" src="https://github.com/user-attachments/assets/2ea2f859-6166-448d-b202-0f9b1c1e35c8" />
+<br/>
+
+
+
 ## 요구 사항
 
 - Windows 10 이상
